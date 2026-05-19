@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>SIX Lagree — Hub</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+  /* ════════════════════════════════════════════════════════
+     SIX LAGREE HUB
+     Per modificare i link: cambia gli href qui sotto nel codice.
+     Ogni voce è marcata con un commento ◀── MODIFICA QUI
+     ════════════════════════════════════════════════════════ */
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: 'Montserrat', sans-serif;
+    background: #1a1a1a;
+    color: #f0f0f0;
+    min-height: 100vh;
+    padding: 40px 20px 60px;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .header { text-align: center; margin-bottom: 14px; }
+  .header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 2.4rem;
+    letter-spacing: 6px;
+    color: #c9a96e;
+    font-weight: 400;
+  }
+  .header p {
+    font-size: .8rem;
+    color: #888;
+    margin-top: 2px;
+    font-weight: 300;
+    letter-spacing: 1px;
+  }
+  .grid {
+    max-width: 480px;
+    margin: 32px auto 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .card {
+    display: block;
+    text-decoration: none;
+    background: #2a2a2a;
+    border: 1px solid #3a3a3a;
+    border-radius: 16px;
+    padding: 22px 22px 18px;
+    transition: border-color .2s, transform .1s;
+  }
+  .card:active { transform: scale(.985); }
+  .card:hover { border-color: #c9a96e; }
+  .card-top {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+  .icon {
+    width: 46px; height: 46px;
+    flex-shrink: 0;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+  }
+  .icon-story { background: rgba(41,52,70,.55); }
+  .icon-coach { background: rgba(201,169,110,.18); }
+  .icon-crm   { background: rgba(184,191,149,.22); }
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #f0f0f0;
+  }
+  .card-sub {
+    font-size: .76rem;
+    color: #888;
+    font-weight: 300;
+    margin-top: 1px;
+  }
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .link-btn {
+    flex: 1;
+    min-width: 120px;
+    text-align: center;
+    text-decoration: none;
+    font-size: .8rem;
+    font-weight: 500;
+    padding: 11px 10px;
+    border-radius: 9px;
+    transition: background .2s;
+  }
+  .link-primary {
+    background: #c9a96e;
+    color: #1a1a1a;
+  }
+  .link-primary:active { background: #dbb97e; }
+  .link-secondary {
+    background: #353535;
+    color: #c9a96e;
+    border: 1px solid #444;
+  }
+  .link-secondary:active { background: #404040; }
+  .footer {
+    text-align: center;
+    margin-top: 44px;
+    font-size: .68rem;
+    color: #555;
+    letter-spacing: 1px;
+  }
+</style>
+</head>
+<body>
+
+  <div class="header">
+    <h1>SIX LAGREE</h1>
+    <p>OPERATIONS HUB</p>
+  </div>
+
+  <div class="grid">
+
+    <!-- ═══════════ 1. STORY GENERATOR ═══════════ -->
+    <div class="card">
+      <div class="card-top">
+        <div class="icon icon-story">&#127916;</div>
+        <div>
+          <div class="card-title">Story Generator</div>
+          <div class="card-sub">Weekly Instagram stories</div>
+        </div>
+      </div>
+      <div class="links">
+        <!-- ◀── MODIFICA QUI: link dell'app generatore stories -->
+        <a class="link-btn link-primary"
+           href="https://sixlagree.github.io/six-stories/">
+           Open generator</a>
+        <!-- ◀── MODIFICA QUI: cartella Drive con CSV + template -->
+        <a class="link-btn link-secondary"
+           href="https://drive.google.com/drive/folders/1etF1eMWc4xgeHCxsrnx2ZAV9OeK8gmRA">
+           CSV &amp; Template</a>
+      </div>
+    </div>
+
+    <!-- ═══════════ 2. COACH REPORT ═══════════ -->
+    <div class="card">
+      <div class="card-top">
+        <div class="icon icon-coach">&#128202;</div>
+        <div>
+          <div class="card-title">Coach Report</div>
+          <div class="card-sub">Monthly hours &amp; salary report</div>
+        </div>
+      </div>
+      <div class="links">
+        <!-- Web app Coach Report -->
+        <a class="link-btn link-primary"
+           href="https://script.google.com/macros/s/AKfycby8TqPBEtKjDSh-JUrltNjR9ceLltvD6sRGO-5gdjRIO6U5jjFRmHaqWYG_sCdjbWk0jw/exec">
+           Open web app</a>
+        <!-- Cartella Drive "Coach Report and PDF" -->
+        <a class="link-btn link-secondary"
+           href="https://drive.google.com/drive/folders/15Yf7DbvHTq5jvmtfITFHGVdHivx0Fe-m">
+           Report &amp; PDF</a>
+      </div>
+    </div>
+
+    <!-- ═══════════ 3. CRM COMMERCIALISTA ═══════════ -->
+    <div class="card">
+      <div class="card-top">
+        <div class="icon icon-crm">&#128188;</div>
+        <div>
+          <div class="card-title">Accounting CRM</div>
+          <div class="card-sub">Monthly extractions — VPS / POS / Bank</div>
+        </div>
+      </div>
+      <div class="links">
+        <!-- Cartella Drive "CRM Extractions" (sottocartelle per mese) -->
+        <a class="link-btn link-primary"
+           href="https://drive.google.com/drive/folders/1wNbv2PpemJ2JqfVGJK8F11qiC5FsjxqE">
+           CRM folder</a>
+        <!-- Cartella Drive "CFG Bank" (estratti banca) -->
+        <a class="link-btn link-secondary"
+           href="https://drive.google.com/drive/folders/1FRKTHcYMwGwMHyjiAd1dqrq__5fKKNjU">
+           CFG statements</a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="footer">SIX LAGREE &middot; STA MAROC SARL</div>
+
+</body>
+</html>
